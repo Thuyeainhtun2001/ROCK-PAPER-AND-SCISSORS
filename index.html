@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <!-- header -->
+        <h1 class="header">ROCK PAPER AND SCISSOR</h1>
+        <!-- button -->
+        <div class="btn">
+            <button onclick="play('ROCK')" style="color: green;">
+                <h4>ROCK</h4>
+                <div class="sign">
+                    <i class="fa-solid fa-hand-fist"></i>
+                </div>
+            </button>
+            <button style="color: chocolate;" onclick="play('PAPER')">
+                <h4>PAPER</h4>
+                <div class="sign">
+                    <i class="fa-solid fa-hand"></i>
+                </div>
+            </button>
+            <button style="color: rgb(34, 34, 225);" onclick="play('SCISSORS')">
+                <h4>SCISSORS</h4>
+                <div class="sign">
+                    <i class="fa-solid fa-hand-scissors"></i>
+                </div>
+            </button>
+        </div>
+        <!-- human and computer choice -->
+        <div class="choice">
+            <h4 class="human"></h4>
+            <h4 class="computer"></h4>
+        </div>
+        <!-- result -->
+        <div class="output">
+            <button class="WIN hidden" style="background-color: green;">
+                <h3>
+                    HUMAN WIN!
+                </h3>
+            </button>
+            <button class="DRAW hidden" style="background-color: yellow;">
+                <h3>
+                    DRAW!!
+                </h3>
+            </button>
+            <button class="LOSE hidden" style="background-color: red;">
+                <h3>
+                    COMPUTER WIN!
+                </h3>
+            </button>
+        </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+
+</html>

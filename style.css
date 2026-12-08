@@ -1,0 +1,39 @@
+body{
+    background-color: pink;
+    text-align: center;
+    font-family: cursive;
+    margin: 100px 0px;
+}
+.header{
+    color: blueviolet;
+    text-decoration: underline;
+}
+.btn button{
+    width: 130px;
+    height: 100px;
+    margin: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 50px;
+}
+.btn button:active{
+    opacity: 0.6;
+    transform: scale(1.15);
+    transition: 0.8s;
+}
+.choice{
+    margin-bottom: 50px;
+}
+.choice h4{
+    color: rgb(78, 20, 185);
+}
+.output button{
+    width: 180px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 20px;
+}
+.hidden{
+    display: none;
+}
